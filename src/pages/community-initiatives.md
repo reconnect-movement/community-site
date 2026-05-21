@@ -36,35 +36,13 @@ Reconnect Sudbury is pioneering a community-effort to create phone free social s
 
 #### In the area?
 
-Send Reconnect Sudbury a note below.
+Reach out to Reconnect Sudbury on Instagram.
 
-<!--
-  Contact form posts to Formspree. To activate:
-    1. Sign up at https://formspree.io (free tier: 50 submissions/mo)
-    2. Create a new form, set the recipient email to Reconnect Sudbury's address
-    3. Replace REPLACE_WITH_FORMSPREE_ID below with the form's ID (e.g. xpzgkqrw)
-  Until activated the form will display but submissions will fail.
--->
-<form class="contact-form" action="https://formspree.io/f/REPLACE_WITH_FORMSPREE_ID" method="POST">
-  <label>
-    <span>Your name</span>
-    <input type="text" name="name" required />
-  </label>
-  <label>
-    <span>Email</span>
-    <input type="email" name="email" required />
-  </label>
-  <label>
-    <span>Town / neighborhood</span>
-    <input type="text" name="location" placeholder="Optional" />
-  </label>
-  <label>
-    <span>Message</span>
-    <textarea name="message" rows="5" required placeholder="Tell Reconnect Sudbury how you'd like to get involved."></textarea>
-  </label>
-  <input type="hidden" name="_subject" value="Reconnect Sudbury contact form" />
-  <button type="submit">Send message</button>
-</form>
+<p class="contact-cta">
+  <a class="contact-button" href="https://instagram.com/reconnectsudbury" target="_blank" rel="noopener">
+    Message @reconnectsudbury
+  </a>
+</p>
 
 ### Featured Press
 
