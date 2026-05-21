@@ -36,13 +36,28 @@ Reconnect Sudbury is pioneering a community-effort to create phone free social s
 
 #### In the area?
 
-Reach out to Reconnect Sudbury on Instagram.
+Send Reconnect Sudbury a note below.
 
-<p class="contact-cta">
-  <a class="contact-button" href="https://instagram.com/reconnectsudbury" target="_blank" rel="noopener">
-    Message @reconnectsudbury
-  </a>
-</p>
+<form class="contact-form" action="https://formspree.io/f/mqejqlyd" method="POST">
+  <label>
+    <span>Your name</span>
+    <input type="text" name="name" required />
+  </label>
+  <label>
+    <span>Email</span>
+    <input type="email" name="email" required />
+  </label>
+  <label>
+    <span>Town / neighborhood</span>
+    <input type="text" name="location" placeholder="Optional" />
+  </label>
+  <label>
+    <span>Message</span>
+    <textarea name="message" rows="5" required placeholder="Tell Reconnect Sudbury how you'd like to get involved."></textarea>
+  </label>
+  <input type="hidden" name="_subject" value="Reconnect Sudbury contact form" />
+  <button type="submit">Send message</button>
+</form>
 
 ### Featured Press
 
