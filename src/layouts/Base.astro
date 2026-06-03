@@ -31,7 +31,9 @@ const navLinks = [
   <body>
     <header class="site-header">
       <div class="container site-header__inner">
-        <a class="site-header__logo" href="https://reconnectmovement.org/">Reconnect</a>
+        <a class="site-header__logo" href="https://reconnectmovement.org/">
+          <img src="/community-site/reconnect-logo.png" alt="The Reconnect Movement — gathering together phone free" />
+        </a>
         <nav class="site-nav" aria-label="Primary">
           <ul>
             {navLinks.map((link) => (
@@ -155,11 +157,14 @@ const navLinks = [
         flex-wrap: wrap;
       }
       .site-header__logo {
-        font-family: var(--font-header);
-        font-size: 38px;
+        display: inline-block;
+        line-height: 0;
         text-decoration: none;
-        color: var(--color-text);
-        line-height: 1;
+      }
+      .site-header__logo img {
+        display: block;
+        height: 72px;
+        width: auto;
       }
       .site-nav ul {
         list-style: none;
